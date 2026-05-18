@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hogwarts | Contacto</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="container">
+      <a href="../index.html">Inicio</a>
+      <a href="comedor.html">Gran Comedor</a>
+      <a href="pociones.html">Pociones</a>
+      <a class="active" href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <span class="badge">Misión 4 · Hoja de estilos externa</span>
+      <h1>Formulario de contacto</h1>
+      
+
+      <section class="card">
+        <span class="badge">Misión 3 · Formularios</span>
+        
+        <p>Llena todos los campos.</p>
+  
+        <form action="../contacto.php" method="POST">
+          <div class="form-group">
+            <label for="Nombre">Nombre</label>
+            <input id="Nombre" name="Nombre" type="text" placeholder="Introduzca su nombre" required>
+          </div>
+  
+          <div class="form-group">
+            <label for="Email">Email</label>
+            <input id="Email" name="Email" type="email"  placeholder="Introduzca el correo del destinatario" required></textarea>
+          </div>
+  
+          <div class="form-group">
+            <label for="Telefono">Teléfono</label>
+            <input id="Telefono" name="Telefono" type="tel" placeholder="Introduzca su número de télefono" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="Mensaje">Mensaje</label>
+            <textarea id="Mensaje" name="Mensaje" type="text"  placeholder="Introduzca el motivo de su consulta" required></textarea>
+          </div>
+          
+  
+        
+  
+          <button class="btn" type="submit">Enviar</button>
+        </form>
+  
+        
+
+      <div class="grid">
+        <div class="card">
+          <h2>Dirección</h2>
+          <p>Gran Comedor, Ala Este, 2ª Planta<br>Hogwarts</p>
+        </div>
+        <div class="card">
+          <h2> Firma</h2>
+          <p>Jaume Pros,
+Alumno de la Casa Hufflepuff Hogwarts School of Witchcraft and Wizardry - 
+“Donde otros buscan la gloria, yo encuentro valor en la lealtad, el esfuerzo y el trabajo bien hecho.”</p>
+        </div>
+      </div>
+
+      <div class="botones">
+      <p><a class="btn" href="../index.html">Carta de presentación</a></p>
+      <p><a class="btn" href="../pages/comedor.html">Gran comedor</a></p>
+      <p><a class="btn" href="../pages/pociones.html">Pociones</a></p>
+      </div>
+    </section>
+  </main>
+
+<footer class="container1">
+  <p>Hecho con constancia y lealtad — <strong>Jaume</strong></p>
+</footer>
+
+  <footer class="container">
+    <p>© Hogwarts Web · DAW · Actividad gamificada HTML & CSS</p>
+  </footer>
+</body>
+</html>

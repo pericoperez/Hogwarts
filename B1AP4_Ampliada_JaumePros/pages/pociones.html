@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hogwarts | Pociones</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="container">
+      <a href="../index.html">Inicio</a>
+      <a href="comedor.html">Gran Comedor</a>
+      <a class="active" href="pociones.html">Pociones</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <span class="badge">Misión 3 · Formularios</span>
+      <h1>Clase de Pociones</h1>
+      <p>Crea una poción mágica completando el siguiente formulario. Valida los campos en HTML y dale estilo en CSS.</p>
+
+      <form action="../pociones.php" method="POST">
+        <div class="form-group">
+          <label for="pocion">Nombre de la poción</label>
+          <input id="pocion" name="pocion" type="text" placeholder="Felix Felicis" required>
+        </div>
+
+        <div class="form-group">
+          <label for="ingredientes">Ingredientes (separados por comas)</label>
+          <textarea id="ingredientes" name="ingredientes" rows="4" placeholder="Escama de dragón, cola de unicornio..." required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="efecto">Efecto principal</label>
+          <select id="efecto" name="efecto" required>
+            <div class="lista">
+            <option value="">Selecciona un efecto</option>
+            <option>Buena suerte</option>
+            <option>Curación</option>
+            <option>Invisibilidad</option>
+            <option>Resistencia al frío</option>
+          </select>
+        </div>
+        </div>
+
+        <div class="form-group">
+          <label><input type="checkbox" required> Confirmo que no usaré esta poción fuera de prácticas</label>
+        </div>
+
+        <button class="btn" type="submit">Preparar poción</button>
+      </form>
+
+      <p class="note">🧪 Reto: añade <code class="inline">:focus</code> y <code class="inline">:valid</code> con estilos visuales para mejorar la usabilidad.</p>
+      <p><a class="btn" href="contacto.html">Ir a la Misión 4</a></p>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>© Hogwarts Web · DAW · Actividad gamificada HTML & CSS</p>
+  </footer>
+</body>
+</html>

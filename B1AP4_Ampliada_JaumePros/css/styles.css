@@ -1,0 +1,145 @@
+
+/* styles.css - Hogwarts HTML & CSS */
+:root{
+  --bg: #0b0c10;
+  --card: #1f2833;
+  --text: #e6e6e6;
+  --accent: #c4a000;
+  --accent-2:#110a0a;
+  --accent-3:#ddb410;
+  --accent-4: #C9A227;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: radial-gradient(circle at 20% 10%, #1a1a1a, var(--bg));
+  color: var(--text);
+  font-family: 'Georgia', serif;
+  min-height: 100%;
+}
+.container { max-width: 980px; margin: 0 auto; padding: 1.5rem; }
+.header {
+  background: #1A1714;
+  backdrop-filter: blur(6px);
+  position: sticky; top: 0; z-index: 10;
+  border-bottom: 3px solid #A86F00;
+}
+nav { display: flex; gap: 1rem; align-items: center; padding: 0.75rem 1rem; }
+nav a {
+  color: var(--text); text-decoration: none; padding: .5rem .75rem; border-radius: 999px;
+  transition: transform .15s ease, background .2s ease;
+}
+nav a:hover { background: rgba(255,255,255,0.08); transform: translateY(-1px); }
+nav a.active { background: linear-gradient(90deg, var(--accent), var(--accent-2)); color: #111; font-weight: bold; }
+.hero {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; align-items: center;
+  padding: 2rem 1rem;
+}
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.0));
+  border: 1px solid #A86F00;
+  border-radius: 20px; padding: 1.2rem;
+  box-shadow: 0 10px 24px #C9A22755;
+}
+
+/* He creado un class llamado card1, con las mismas propiedades que card, pero solo asignada a la tarjeta de la casa electa, para cambiar ciertos detalles sin modificar el resto de tarjetas*/
+.card1 {
+  background: linear-gradient(180deg, #C9A227, #C9A227);
+  border: 1px solid #A86F00;
+  border-radius: 20px; padding: 1.2rem;
+  box-shadow: 0 0 20px 8px #C9A22755;
+}
+
+
+
+h1, h2, h3 { margin: 0 0 .75rem 0; }
+.badge { display: flex; padding: .35rem .65rem; border-radius: 999px;
+  background: rgba(196,160,0,.15); color: #ffdd55; border:1px solid rgba(196,160,0,.35); font-size: .85rem; }
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.btn {
+  margin-bottom: 20px;
+  animation: btnBrillo 2.2s ease-in-out infinite;
+  display:inline-block; padding:.6rem 1rem; border-radius:12px; text-decoration:none; color:#111;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2)); font-weight:700;
+  box-shadow: 0 8px 18px rgba(0,0,0,.35); transition: transform .15s ease;
+}
+.btn:hover { transform: translateY(-2px); }
+footer { margin-top: 3rem; opacity:.8; font-size:.9rem; }
+table { width: 100%; border-collapse: collapse; background: rgba(255,255,255,.03); }
+th, td { padding: .75rem; border-bottom: 1px solid rgba(255,255,255,.08); text-align: left; }
+tr:hover { background: rgba(255,255,255,.06); }
+.form-group { display:flex; flex-direction:column; gap:.5rem; margin-bottom: 1rem; }
+input, textarea, select {
+  padding:.6rem .75rem; border-radius:10px; border: 1px solid rgba(255,255,255,.18);
+  background: rgba(255, 255, 255, 0.06); color: var(--text);
+}
+label { font-weight: bold; }
+.note { font-size:.9rem; opacity:.9; }
+.house-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(160px,1fr)); gap: 1rem; }
+.house { text-align:center; padding:.5rem; }
+.house img { width: 240px; height:auto; filter: drop-shadow(0 10px 12px #000000); transition: transform .2s ease; }
+.house img:hover { transform: translateY(-6px) rotate(-2deg) scale(1.03); }
+code.inline { background: rgba(0,0,0,.3); padding:.1rem .35rem; border-radius:6px; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+
+.plato_del_dia{
+  color: #FFF3C4;
+  font-style:italic;
+  background-color: #A86F00;
+  border-radius: 20px;
+}
+/* He creado una clase llamada "plato_del_dia" que será aplicado al plato del dia para cambiar el estilo de la letra, el color y el color del fondo*/
+
+.presentación{
+  color: #000000;
+  font-style:italic;
+  border-radius: 20px;
+}
+/* He creado una clase llamada "presentación" para modificar el texto de mi carta de presentación */
+
+.lista{
+  color: #000000;
+}
+/* He creado una clase para modificar la apariencia de la lista de efectos de las pociones */
+
+.lista,select:valid{
+  display: inline-block;padding:.6rem 1rem;border-radius: 12px;text-decoration:none; color: #111;
+  box-shadow: 0 8px 18px rgba (0,0,0,35); transition: transform.15s ease;
+  background: linear-gradient(90deg,var(--accent-2),var(--accent-3),var(--accent-4));
+  background-size: 200% 200%;
+  animation: gradientshift 3s ease infinite;
+  font-weight: 700;
+  color: white;
+}
+
+/* Cambia el color de la opción elegida en el desplegable de las pociones */
+
+.container1{
+max-width: 1000px; margin: 0 auto; padding: 1.5rem;
+
+}
+/* He creado la clase container 1 para el pie de página final */
+
+.botones {
+    display: flex;           /* coloca los hijos en fila */
+    gap: 1rem;               /* separación entre botones */
+    margin-top: 1.5rem;
+}
+
+/* He creado esta clase llamada botones para que los botones del final queden alineados uno al lado del otro y no apilados uno encima del otro */
+
+@keyframes btnBrillo {
+    0% {
+        box-shadow: 0 0 6px rgba(245, 197, 24, 0.25),
+                    0 0 12px rgba(245, 197, 24, 0.15);
+    }
+    50% {
+        box-shadow: 0 0 14px rgba(245, 197, 24, 0.6),
+                    0 0 28px rgba(245, 197, 24, 0.35);
+    }
+    100% {
+        box-shadow: 0 0 6px rgba(245, 197, 24, 0.25),
+                    0 0 12px rgba(245, 197, 24, 0.15);
+    }
+}
+
+/* He creado este "@keyframes" para añadirle brillo a los botones */
